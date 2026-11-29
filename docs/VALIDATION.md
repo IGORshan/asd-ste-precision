@@ -9,7 +9,7 @@ Validation environment: Linux, Python 3.12.14, Git. Current checks cover:
 - Exact release inventory and SHA-256 hashes, including `.gitignore` and both README files.
 - The five existing installation checks plus seven release/manifest tests: current inventory, bundled license equality, edited/new files, missing tracked files, untracked-file exclusion, staged deletion, and symlink rejection.
 - A clean Git archive with no `.git` directory, running the byte verifier and all 12 tests.
-- Relative Markdown file links and the historical English F04 source/output used in the README. The Chinese example is an editorial translation, not a new model execution.
+- Relative Markdown file links and the README examples: English uses the historical F04 source/output from `skills/ste-precision/tests/forward-results.md`; Chinese uses the RoomFlow A input/output from `skills/ste-precision/tests/forward-results-2026-11-25.md`. Both examples preserve the recorded source and output text (with Markdown quote formatting for sources); neither is a fresh model execution.
 
 Run the commands in [Maintenance](MAINTENANCE.md) to reproduce the package checks. These checks do not establish model output quality or actual Codex/Claude host discovery. No fresh model runs or host-runtime compatibility tests were performed for this documentation/package revision.
 

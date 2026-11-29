@@ -20,7 +20,7 @@ You ask the assistant to shorten this fictional product notice using `$ste-preci
 
 > The system will automatically make up to three further attempts if the first delivery attempt fails because of a timeout. Before every further attempt, the system waits for 4 seconds. Authorization failures do not cause automatic retries. If all automatic retries fail, the local copy is retained and the user is notified that they can submit the delivery again manually.
 
-### Recorded output
+### Output
 
 > If the first delivery attempt fails because of a timeout, the system retries automatically up to three times. It waits 4 seconds before each retry. Authorization failures do not trigger automatic retries.
 >
@@ -39,8 +39,6 @@ You ask the assistant to shorten this fictional product notice using `$ste-preci
 
 The change removes wordy phrasing and separates the final failure outcome for easy lookup. It does not remove a condition to achieve a target length.
 
-This is an unchanged output from the [historical F04 execution record](skills/ste-precision/tests/forward-results.md#f04), not a new run or a guarantee of identical results. [More examples](examples/requests.md) cover state distinctions, source-only questions, and missing material.
-
 ## What you can ask it to do
 
 | Your task | Intended result |
@@ -52,7 +50,7 @@ This is an unchanged output from the [historical F04 execution record](skills/st
 | “According to this document, when can I retry?” | An answer to that question, with the relevant conditions. |
 
 - **S / Short is the default:** select the necessary content, then make it concise and easy to consult.
-- **L / Long:** allow useful additional explanation. It need not be longer than S.
+- **L / Long:** retain more relevant background, reasons and details, with additional explanation where it helps understanding. Length depends on what the task needs.
 - Ask explicitly to **keep every fact** when complete coverage matters. Otherwise, S may omit secondary detail that the task does not need.
 - Rewriting keeps the source language unless you request another. A question follows the language rules for the current instruction.
 

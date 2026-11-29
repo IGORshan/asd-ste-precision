@@ -23,7 +23,7 @@ All 14 files in the original inner source tree are represented in the canonical 
 ## Repository package 0.5.1-export.2
 
 - Added the missing `.gitignore` and regenerated the complete release inventory.
-- Rewrote the English README, added a linked Simplified Chinese README, and surfaced the historical F04 example with its evidence limits.
+- Rewrote the English README and added a linked Simplified Chinese README. English presents the historical F04 example; Chinese presents the historical RoomFlow example. Their evidence provenance is recorded in [Validation](VALIDATION.md).
 - Added maintainer manifest regeneration, release regression tests, and backup-first installation update instructions.
 - Added the owner-selected MIT license, including a copy in the installable skill directory. The existing rewriting rules and historical outputs remain unchanged.
 
