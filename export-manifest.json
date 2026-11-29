@@ -2,11 +2,11 @@
   "schema_version": 1,
   "package_name": "asd-ste-precision",
   "package_kind": "single-skill",
-  "export_version": "0.5.1-export.1",
+  "export_version": "0.5.1-export.2",
   "source_version": "0.5.1",
   "prepared_date": "2026-11-29",
   "release_status": "ready",
-  "readiness_scope": "Reviewed source package for owner repository upload; target runtimes not tested",
+  "readiness_scope": "Repository package; installation files tested, target runtimes not tested",
   "skills": [
     {
       "name": "ste-precision",
@@ -20,7 +20,7 @@
       "author": "Lishan Sun"
     }
   ],
-  "license_status": "No license grant supplied or added",
+  "license_status": "MIT for original project contributions; third-party rights retained",
   "targets": [
     {
       "name": "Codex",
@@ -47,23 +47,38 @@
   "files": [
     {
       "path": ".gitignore",
-      "size_bytes": 72,
-      "sha256": "bdc5671e58cafc0b76e573ecb4aab8e1c41f3e46557c44b5f7cb0163257965be"
+      "size_bytes": 58,
+      "sha256": "6cac10c5205c91a215a6fdfaa54dac2a62d7a17860afad90e4af2f905e07a345"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 1067,
+      "sha256": "dd0d97a5aeaa1bb53bc27418522479f0462efbda4a478c1002eb73219b7c8187"
     },
     {
       "path": "LICENSE_STATUS.md",
-      "size_bytes": 704,
-      "sha256": "95843825c81ea6cc9d1bab2235a638d96bebdfc77d0b59b3687afba1dadd4976"
+      "size_bytes": 1093,
+      "sha256": "7bcb40c1eac0226b396a8448db630a17a0ffa5c278be7a2ee1ecfbf6a9030e7a"
     },
     {
       "path": "README.md",
-      "size_bytes": 6986,
-      "sha256": "751ae0b432d55721f63d81ec316c17d64b8a608887aa66d4347134464eb928d0"
+      "size_bytes": 9530,
+      "sha256": "e3291ab40d395db93743e377acd7605ed4b04d162bb77c8ae0184ec1d2b0dcea"
+    },
+    {
+      "path": "README_zh_CN.md",
+      "size_bytes": 8757,
+      "sha256": "f7fd836ab42577367195613e95d829eb82239b29ee59bbe35932cc09000b8ebd"
     },
     {
       "path": "docs/EXPORT-REPORT.md",
-      "size_bytes": 4040,
-      "sha256": "dc0d9b641508b3848acc5e4c3bdd81eb8d4a35823b76d1a07a12df2fd62a6ac5"
+      "size_bytes": 4403,
+      "sha256": "2c837763c618169cf016305474c25bb7fbe047ade9441215bd31bf72459561bf"
+    },
+    {
+      "path": "docs/MAINTENANCE.md",
+      "size_bytes": 4371,
+      "sha256": "5a48e861e322e59f8397e2a49af5b9b09a6f21db5c5ad179b0a9a75c741771a7"
     },
     {
       "path": "docs/PORTABILITY.md",
@@ -72,13 +87,13 @@
     },
     {
       "path": "docs/PROVENANCE.md",
-      "size_bytes": 2844,
-      "sha256": "d3b167e1a260556832903ff86cbed1983146b2244db6301d9b2ed55d7d605447"
+      "size_bytes": 3688,
+      "sha256": "e3614dd33a699690b7df7adb13eda4f2bec8025c78867fab8ee6e015833e8af9"
     },
     {
       "path": "docs/VALIDATION.md",
-      "size_bytes": 5077,
-      "sha256": "b37e65d142f5edcc660c84fdadd4be72f04e6ff44ce9da765e2b082f950da8fe"
+      "size_bytes": 6545,
+      "sha256": "0ad415084f08e29a43b791209f701cc10784fb6e1544e96bb86cef391db38fb6"
     },
     {
       "path": "docs/source-file-map.json",
@@ -96,9 +111,19 @@
       "sha256": "cad244b487a26b0c3b88377300d886a0e06708febb9a9b8e46d73993236e84fc"
     },
     {
+      "path": "scripts/update_manifest.py",
+      "size_bytes": 2552,
+      "sha256": "ae5af1f81710ecf9c12436175c6981a7cee06ba1050ce8d15286663625090d5d"
+    },
+    {
       "path": "scripts/verify_package.py",
       "size_bytes": 1933,
       "sha256": "52260436245722cf7ce4e105a010ee849dd7af2a55e466239e9d00551aff02b7"
+    },
+    {
+      "path": "skills/ste-precision/LICENSE",
+      "size_bytes": 1067,
+      "sha256": "dd0d97a5aeaa1bb53bc27418522479f0462efbda4a478c1002eb73219b7c8187"
     },
     {
       "path": "skills/ste-precision/SKILL.md",
@@ -174,6 +199,11 @@
       "path": "tests/test_export.py",
       "size_bytes": 3072,
       "sha256": "0b79d65f264ad6cbc5903fa9451b482b31753fcba1ea343c2d647b14834bf665"
+    },
+    {
+      "path": "tests/test_manifest.py",
+      "size_bytes": 3837,
+      "sha256": "8bf8c39034c07acd39acef07abb5de320b7dd0766087a71f344cf47aeea4216b"
     }
   ]
 }

@@ -1,4 +1,21 @@
-# Export validation — 2026-11-29
+# Package validation
+
+## Repository package 0.5.1-export.2 — 2026-11-29
+
+This revision fixes the initial GitHub upload’s missing `.gitignore`, adds bilingual README documentation and MIT licensing, and provides manifest regeneration and maintenance instructions. Rewriting rules and historical outputs are unchanged.
+
+Validation environment: Linux, Python 3.12.14, Git. Current checks cover:
+
+- Exact release inventory and SHA-256 hashes, including `.gitignore` and both README files.
+- The five existing installation checks plus seven release/manifest tests: current inventory, bundled license equality, edited/new files, missing tracked files, untracked-file exclusion, staged deletion, and symlink rejection.
+- A clean Git archive with no `.git` directory, running the byte verifier and all 12 tests.
+- Relative Markdown file links and the historical English F04 source/output used in the README. The Chinese example is an editorial translation, not a new model execution.
+
+Run the commands in [Maintenance](MAINTENANCE.md) to reproduce the package checks. These checks do not establish model output quality or actual Codex/Claude host discovery. No fresh model runs or host-runtime compatibility tests were performed for this documentation/package revision.
+
+## Historical export.1 validation — 2026-11-29
+
+The following is the original export report. Its successful archive check predates the GitHub upload that omitted `.gitignore`; it must not be read as a successful check of that upload.
 
 ## Scope
 

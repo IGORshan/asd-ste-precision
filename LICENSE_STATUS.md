@@ -1,7 +1,9 @@
-# License status
+# License and attribution
 
-The supplied ASD-STE Precision 0.5.1 package credits Lishan Sun and contains no license file or explicit reuse grant. This export does not add a license or describe the project as open source.
+ASD-STE Precision's original skill instructions, code and documentation are licensed under the [MIT License](LICENSE), selected by the owner on 2026-11-29. You may use them in your projects, modify them, and redistribute them, including commercially, subject to the license's notice requirements. The software is provided without warranty.
 
-The owner can review this prepared repository and choose the intended license for a later release. Until an explicit license is provided, the presence of these files in a repository is not a grant of reuse rights. Do not automatically apply MIT, Apache-2.0 or another license to this package or to its referenced third-party materials.
+A copy of the license is included in `skills/ste-precision/` so that project-local installations retain the copyright and permission notice.
 
-Public source links and attribution in the skill are preserved. The full third-party standards and external source attachments are not redistributed here.
+This grant covers the author's contributions. It does not relicense ASD-STE100, its controlled dictionary, FAA publications, or third-party source material quoted or referenced in examples and historical reports. Those materials remain subject to their respective rights. The full external standards and source attachments are not bundled.
+
+The initial 0.5.1-export.1 snapshot had no reuse license. Historical export reports describe that earlier state; the current license is the one linked above. The project does not claim ASD endorsement, certification, or official affiliation.

@@ -1,5 +1,7 @@
 # Export report
 
+> Historical record for **0.5.1-export.1**. Its original no-license and pre-upload statements describe that snapshot. The current repository uses the [MIT License](../LICENSE); see [provenance](PROVENANCE.md) for export.2 changes. The later upload omitted `.gitignore`, so the original archive checks below did not establish the integrity of that GitHub upload.
+
 Source: ASD-STE Precision **0.5.1**. Export: **0.5.1-export.1**. Date: **2026-11-29**.
 
 ## Decision
