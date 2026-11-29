@@ -2,13 +2,13 @@
 
 **English** · [简体中文](README_zh_CN.md)
 
-**Distill texts of different lengths into clear, readable content so you can quickly grasp the central ideas and key details.**
+**Summarize and format text of any length, style or subject to help AI users grasp the main ideas and essential details faster.**
 
-ASD-STE Precision is a set of writing instructions for an AI assistant, inspired by selected principles from [ASD-STE100 Simplified Technical English](#where-asd-ste100-comes-from), a technical-writing standard with roots in aircraft maintenance documentation. Its purpose is to help people using AI in everyday tasks understand the essentials faster, with less time spent reading repetition, unnecessary elaboration, or awkward phrasing.
+ASD-STE Precision is a set of writing instructions for AI assistants. It draws on selected principles from [ASD-STE100 Simplified Technical English](#where-asd-ste100-comes-from), a technical-writing standard developed for aircraft maintenance documentation. It aims to make everyday reading with AI easier by reducing repetition, lengthy introductions and awkward phrasing so the main points are easier to understand.
 
-The skill guides word choice, sentence structure, and organization to make the result natural and easy to scan. It gives the model room to analyze the material and omit optional details that the task does not need, while requiring it to preserve the source's meaning, key information, necessary conditions, and degree of certainty. The goal is to reduce reading effort while maintaining precision.
+The skill gives the model rules for selecting content and expressing it clearly. These guide its analysis of the material and how it organizes the result. The model can omit optional details that the task does not need, while preserving the original meaning, essential information and necessary conditions.
 
-The skill will continue to evolve through feedback from actual use, example-based calibration, and testing, with ongoing refinements to content selection, clarity, and fidelity to the source.
+The skill will continue to improve through feedback from actual use. Example-based calibration and testing will help refine what it keeps, what it leaves out and how clearly and faithfully it expresses the source.
 
 [See an example](#a-before-and-after-example) · [Get started](#get-started) · [Where STE comes from](#where-asd-ste100-comes-from) · [License](#license)
 

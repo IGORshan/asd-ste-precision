@@ -62,13 +62,13 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 9811,
-      "sha256": "2a4a4e1f39d56e738e950922be87d4ffb83cce6977d3cf75f5b144ce633a040b"
+      "size_bytes": 9724,
+      "sha256": "23994356e5449fd61f06eccc4090b8014f299c83ad61a90c45b453d172607c13"
     },
     {
       "path": "README_zh_CN.md",
-      "size_bytes": 8974,
-      "sha256": "a551b21bdb7b3e85ec52d3f832c231da34c619539c0b48473f40d1f41f498d9c"
+      "size_bytes": 8900,
+      "sha256": "b9c61180c1e6bdb4cd6c51ad3ca6c316c9024fd9d2b9043b0d25096fa542825e"
     },
     {
       "path": "docs/EXPORT-REPORT.md",
