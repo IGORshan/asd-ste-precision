@@ -1,0 +1,8 @@
+interface:
+  display_name: "ASD-STE Precision"
+  short_description: "ASD-STE100-inspired rewrites for clear, quick reference"
+  default_prompt: "Use $ste-precision to turn this material into a concise, easy-to-scan reference while preserving its key meaning and necessary conditions."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  allow_implicit_invocation: false

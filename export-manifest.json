@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "package_name": "asd-ste-precision",
+  "package_kind": "single-skill",
+  "export_version": "0.5.1-export.1",
+  "source_version": "0.5.1",
+  "prepared_date": "2026-11-29",
+  "release_status": "ready",
+  "readiness_scope": "Reviewed source package for owner repository upload; target runtimes not tested",
+  "skills": [
+    {
+      "name": "ste-precision",
+      "path": "skills/ste-precision"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Author-supplied account package",
+      "version": "0.5.1",
+      "author": "Lishan Sun"
+    }
+  ],
+  "license_status": "No license grant supplied or added",
+  "targets": [
+    {
+      "name": "Codex",
+      "status": "structurally-reviewed",
+      "installation_preparation": "tested",
+      "runtime": "not-tested"
+    },
+    {
+      "name": "Claude Code",
+      "status": "structurally-reviewed",
+      "installation_preparation": "tested",
+      "runtime": "not-tested"
+    },
+    {
+      "name": "Other file-capable agents or plain chat",
+      "status": "manual-adaptation",
+      "runtime": "not-tested"
+    }
+  ],
+  "excluded_from_hash_inventory": [
+    "export-manifest.json",
+    ".git/**"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 72,
+      "sha256": "bdc5671e58cafc0b76e573ecb4aab8e1c41f3e46557c44b5f7cb0163257965be"
+    },
+    {
+      "path": "LICENSE_STATUS.md",
+      "size_bytes": 704,
+      "sha256": "95843825c81ea6cc9d1bab2235a638d96bebdfc77d0b59b3687afba1dadd4976"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 6986,
+      "sha256": "751ae0b432d55721f63d81ec316c17d64b8a608887aa66d4347134464eb928d0"
+    },
+    {
+      "path": "docs/EXPORT-REPORT.md",
+      "size_bytes": 4040,
+      "sha256": "dc0d9b641508b3848acc5e4c3bdd81eb8d4a35823b76d1a07a12df2fd62a6ac5"
+    },
+    {
+      "path": "docs/PORTABILITY.md",
+      "size_bytes": 4433,
+      "sha256": "a8bdc807553c539b25d7f6c0c6f783e8557f0a1a6373441516a0d611b3773c82"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "size_bytes": 2844,
+      "sha256": "d3b167e1a260556832903ff86cbed1983146b2244db6301d9b2ed55d7d605447"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "size_bytes": 5077,
+      "sha256": "b37e65d142f5edcc660c84fdadd4be72f04e6ff44ce9da765e2b082f950da8fe"
+    },
+    {
+      "path": "docs/source-file-map.json",
+      "size_bytes": 4662,
+      "sha256": "e9e9403d844966f39afef030532c5e49926d4caf09100b0855c3004a9fa31830"
+    },
+    {
+      "path": "examples/requests.md",
+      "size_bytes": 2024,
+      "sha256": "d30976097ee44620166f2e758aaa1f079988f7e3b1cac30eb303fea2fe29a859"
+    },
+    {
+      "path": "scripts/prepare_install.py",
+      "size_bytes": 3341,
+      "sha256": "cad244b487a26b0c3b88377300d886a0e06708febb9a9b8e46d73993236e84fc"
+    },
+    {
+      "path": "scripts/verify_package.py",
+      "size_bytes": 1933,
+      "sha256": "52260436245722cf7ce4e105a010ee849dd7af2a55e466239e9d00551aff02b7"
+    },
+    {
+      "path": "skills/ste-precision/SKILL.md",
+      "size_bytes": 7530,
+      "sha256": "379fdcca03dc7bfcb5374c9fcf4f8bfea5dd15e2750a3c9176dc3b787ccebf87"
+    },
+    {
+      "path": "skills/ste-precision/agents/openai.yaml",
+      "size_bytes": 396,
+      "sha256": "d51cac6fb45b3dbbe59c4fbf5383275ffba4ee3db096a48af9011e6fb4c2c002"
+    },
+    {
+      "path": "skills/ste-precision/assets/icon.svg",
+      "size_bytes": 1210,
+      "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+    },
+    {
+      "path": "skills/ste-precision/references/calibration-examples.md",
+      "size_bytes": 10763,
+      "sha256": "d128e9cf6b8f4aee1443d48d110fddf300585febc629480631e24ae63787a8e5"
+    },
+    {
+      "path": "skills/ste-precision/references/core-rules.md",
+      "size_bytes": 9461,
+      "sha256": "ebc09fc060ef2a835a6239f4ecb008b52df888cf344696eb9b28f458c1fdf3b6"
+    },
+    {
+      "path": "skills/ste-precision/references/long-explain.md",
+      "size_bytes": 1258,
+      "sha256": "878155485a1a9ee7b1666861a330955f82b10d33c081704d8e6e53a7e3044141"
+    },
+    {
+      "path": "skills/ste-precision/references/short-manual.md",
+      "size_bytes": 4347,
+      "sha256": "cd50c7343f750a45d038633da81d44f3d8bc85908c6eac5110ff47bd014842d8"
+    },
+    {
+      "path": "skills/ste-precision/tests/english-results-2026-11-25.md",
+      "size_bytes": 3353,
+      "sha256": "f64c99641a910b8fbe6caedbdc01d0a91de1c33a91998c837840a0286689d09e"
+    },
+    {
+      "path": "skills/ste-precision/tests/forward-results-2026-11-25.md",
+      "size_bytes": 15880,
+      "sha256": "b54e525ebf7d12598c9b4f3b8d8eb7ee88e73cbd9e80dc472cb9933906a6ab8a"
+    },
+    {
+      "path": "skills/ste-precision/tests/forward-results-v0.3.md",
+      "size_bytes": 12473,
+      "sha256": "324afdf9e37d26d6ccd8fd544223f4a078cae8d7b06f2b8dbc646988fcf9c2ed"
+    },
+    {
+      "path": "skills/ste-precision/tests/forward-results-v0.4.md",
+      "size_bytes": 7818,
+      "sha256": "5fab95e8ab23bd1585c10f842a057fd876ef36ed62cf7ed3754e9c034a64159b"
+    },
+    {
+      "path": "skills/ste-precision/tests/forward-results-v0.5.md",
+      "size_bytes": 5062,
+      "sha256": "bf04ceac9727dcdf8617b2aadeee8c9d6ab3e5be04dd5b1f10a8fdf546335f02"
+    },
+    {
+      "path": "skills/ste-precision/tests/forward-results.md",
+      "size_bytes": 8078,
+      "sha256": "fc46d1a841b13185711cf9fa30f9221698c4f566bffc46f5f1baa2d7d2273c74"
+    },
+    {
+      "path": "skills/ste-precision/tests/test-cases.md",
+      "size_bytes": 11758,
+      "sha256": "336ea65748006687ab908af87e35fb1eadda9caa5a0e8a3f9df80a35299af636"
+    },
+    {
+      "path": "tests/test_export.py",
+      "size_bytes": 3072,
+      "sha256": "0b79d65f264ad6cbc5903fa9451b482b31753fcba1ea343c2d647b14834bf665"
+    }
+  ]
+}
