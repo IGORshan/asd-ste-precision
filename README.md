@@ -2,13 +2,13 @@
 
 **English** · [简体中文](README_zh_CN.md)
 
-**Turn a long explanation into something you can quickly understand and use—while keeping the conditions that matter.**
+**Distill texts of different lengths into clear, readable content so you can quickly grasp the central ideas and key details.**
 
-Give your AI assistant a product description, a set of rules, or a procedure. ASD-STE Precision helps it select the information your task needs, remove repetition, and rewrite the result in clear language. It can also translate supplied material or answer a specific question about it.
+ASD-STE Precision is a set of writing instructions for an AI assistant, inspired by selected principles from [ASD-STE100 Simplified Technical English](#where-asd-ste100-comes-from), a technical-writing standard with roots in aircraft maintenance documentation. Its purpose is to help people using AI in everyday tasks understand the essentials faster, with less time spent reading repetition, unnecessary elaboration, or awkward phrasing.
 
-For example, a shorter instruction should still tell you **who can act, when they can act, what the limits are, and what happens if something fails**. “You may retry” must not become “you must retry.”
+The skill guides word choice, sentence structure, and organization to make the result natural and easy to scan. It gives the model room to analyze the material and omit optional details that the task does not need, while requiring it to preserve the source's meaning, key information, necessary conditions, and degree of certainty. The goal is to reduce reading effort while maintaining precision.
 
-This is a set of instructions for an AI assistant, by **Lishan Sun**. You supply the material and explicitly invoke the skill; the assistant reads its rules and produces the result. The rules guide selection and review, but the model can still make mistakes.
+The skill will continue to evolve through feedback from actual use, example-based calibration, and testing, with ongoing refinements to content selection, clarity, and fidelity to the source.
 
 [See an example](#a-before-and-after-example) · [Get started](#get-started) · [Where STE comes from](#where-asd-ste100-comes-from) · [License](#license)
 
