@@ -13,7 +13,7 @@ python3 -B -m unittest discover -s tests -v
 
 The verifier compares the exact file inventory and SHA-256 checksums with `export-manifest.json`. It detects missing, unexpected, or changed release files. Keep generated files and installed copies outside the source directory when running it.
 
-The automated suite contains 12 tests covering:
+The packaging and installation tests cover:
 
 - Codex and Claude installation files, required resources, and invocation metadata.
 - Refusal to overwrite an existing installation or use an unsafe symlink path.
@@ -21,6 +21,12 @@ The automated suite contains 12 tests covering:
 - Release inventory and agreement between the root and bundled licenses.
 
 These checks test package integrity and installation preparation. They do not invoke a model or measure writing quality. See [Maintenance](MAINTENANCE.md) for intentional file changes and release checks.
+
+## Writing-checker tests
+
+The [development checkers](CHECKING.md) provide Chinese and English style suggestions, source-comparison hints, explicit-literal checks, and batch comparisons. Their regression tests cover supported quantity equivalence, protected Markdown/code, uncertainty and permission changes, optional-detail annotations, exact evidence locations, and missing or malformed inputs and reports.
+
+The twelve bilingual cases include editorial acceptable outputs and deliberately mutated outputs. They test the checkers, not the skill's model performance. Some semantic errors can produce no heuristic finding; required-meaning reviews stay pending in every source-based report. The tools do not run an LLM judge or claim full semantic validation.
 
 ## Model-output evaluation
 

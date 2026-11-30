@@ -2,11 +2,11 @@
   "schema_version": 1,
   "package_name": "asd-ste-precision",
   "package_kind": "single-skill",
-  "export_version": "0.5.1-export.2",
+  "export_version": "0.5.1-export.3",
   "source_version": "0.5.1",
-  "prepared_date": "2026-11-29",
+  "prepared_date": "2026-11-30",
   "release_status": "ready",
-  "readiness_scope": "Repository package; installation files tested, target runtimes not tested",
+  "readiness_scope": "Repository package; installation and development checks tested, target runtimes not tested",
   "skills": [
     {
       "name": "ste-precision",
@@ -62,13 +62,18 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 13747,
-      "sha256": "a222605b0481fddc3b9419dbc7beeb748563bae40a8ffefed0a4eb6dcd7da8a9"
+      "size_bytes": 14104,
+      "sha256": "fd7a55f7ec4f87e91d7c36a300abf6c93946447c146fad59debb7d70c708bdc4"
     },
     {
       "path": "README_zh_CN.md",
-      "size_bytes": 12678,
-      "sha256": "7b7603c7c5f5d2b9969410801a1b92b062e00b7609662fde45d49e0b30280313"
+      "size_bytes": 12992,
+      "sha256": "ecebc56b2fd5400f304e94992c5acb9d33b5ffaa3e48e64284ab751fab9ad4ab"
+    },
+    {
+      "path": "docs/CHECKING.md",
+      "size_bytes": 7599,
+      "sha256": "97673ff3255958f2c951274c62e7e9d830fddec493572464d73e420d0aeceed9"
     },
     {
       "path": "docs/COMPARISONS.md",
@@ -77,8 +82,8 @@
     },
     {
       "path": "docs/MAINTENANCE.md",
-      "size_bytes": 5774,
-      "sha256": "9d0d84a6de5912b25ef1703de02c345eb849e34fa7cecb255719fda75094b111"
+      "size_bytes": 5787,
+      "sha256": "18867cfc5c2dd5ff290aa81ee1e36d8c130a0e2ea4d4aa1e26e961b9a1df63cc"
     },
     {
       "path": "docs/PORTABILITY.md",
@@ -92,13 +97,158 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "size_bytes": 2560,
-      "sha256": "f865b23519e23946a84b194a8c24530a5e0318bb343d71c7fa74de042ef11fca"
+      "size_bytes": 3315,
+      "sha256": "fe0e3d6dd795bc919dbb3d89efac200d6e9519067485a13cb27de022a3e493be"
+    },
+    {
+      "path": "evals/cases.json",
+      "size_bytes": 9564,
+      "sha256": "44da00c0383dcf4b3e539b4e5b3e7cfc2e79ce536b8c2d4d01c78204a51f5a11"
+    },
+    {
+      "path": "evals/fixture_expectations.json",
+      "size_bytes": 1502,
+      "sha256": "fbaf49bb24191e0493dbba6eafba00c707e09defd7b064d2c61ff7693ee2abf7"
+    },
+    {
+      "path": "evals/fixtures/accepted/en-01.md",
+      "size_bytes": 51,
+      "sha256": "60775d5e5680ff10a9b5be0b4e807dbc719d5097ef1436d114b088c71c321007"
+    },
+    {
+      "path": "evals/fixtures/accepted/en-02.md",
+      "size_bytes": 99,
+      "sha256": "0ff2afd14febd38fd92f32c4701ff91950d1c30bbca20cb7b0c972197d9e115d"
+    },
+    {
+      "path": "evals/fixtures/accepted/en-03.md",
+      "size_bytes": 39,
+      "sha256": "7a6c11f555622d6e5bca266064ca3667f8b27df789845c68c400b32671f32306"
+    },
+    {
+      "path": "evals/fixtures/accepted/en-04.md",
+      "size_bytes": 80,
+      "sha256": "ecbc710733f5c776e11b5220ff3ae53bc12593232c59634f7bbcb90a84a68950"
+    },
+    {
+      "path": "evals/fixtures/accepted/en-05.md",
+      "size_bytes": 105,
+      "sha256": "b3658afb700a15a0aca089c61083ed34c7ea1f8e20832202d4f68947699d9acc"
+    },
+    {
+      "path": "evals/fixtures/accepted/en-06.md",
+      "size_bytes": 91,
+      "sha256": "a3b039b9cebfb0bfda32b9d99bbafc5e8305e12b307d8bef629057cf90958f49"
+    },
+    {
+      "path": "evals/fixtures/accepted/zh-01.md",
+      "size_bytes": 52,
+      "sha256": "fb24bd51eb72ab277c876f070103ccdd7109272cbf0ead3dcafdb3c3521bd0bd"
+    },
+    {
+      "path": "evals/fixtures/accepted/zh-02.md",
+      "size_bytes": 82,
+      "sha256": "b58fd190341cf0a9ec5e4222e242fb3a497f1a38f43b118dc2c8897ac7742f27"
+    },
+    {
+      "path": "evals/fixtures/accepted/zh-03.md",
+      "size_bytes": 56,
+      "sha256": "d3989a9fc1ee47ae21c9e7a5922990215f2fb6b32fe02ec337860a50e4f682d5"
+    },
+    {
+      "path": "evals/fixtures/accepted/zh-04.md",
+      "size_bytes": 97,
+      "sha256": "ac24e2db6c6422b2209b52a10028cca7219dc4ca215e2d01a9de987675e95488"
+    },
+    {
+      "path": "evals/fixtures/accepted/zh-05.md",
+      "size_bytes": 84,
+      "sha256": "90e3b227377ccc2fa0bb2d8b6661467b8e5ae351dfd21a6fd8aa7c756a495534"
+    },
+    {
+      "path": "evals/fixtures/accepted/zh-06.md",
+      "size_bytes": 130,
+      "sha256": "bdb0707442bae7b66d0f11e76497ad5e2c49ac76cb396620baca5994eda5cf2d"
+    },
+    {
+      "path": "evals/fixtures/mutated/en-01.md",
+      "size_bytes": 46,
+      "sha256": "2bfcfaaf8588f6898205bf63423de081757c9f3d7f788d8707d5abd660547887"
+    },
+    {
+      "path": "evals/fixtures/mutated/en-02.md",
+      "size_bytes": 92,
+      "sha256": "ca8ddf629da0c548e0ebaf22363b406c151f4818783f4580cfd2f00260760e99"
+    },
+    {
+      "path": "evals/fixtures/mutated/en-03.md",
+      "size_bytes": 38,
+      "sha256": "7313ccd43f74a4d5f5340c4efab276e9c653a4a40940376044d7df1be5460756"
+    },
+    {
+      "path": "evals/fixtures/mutated/en-04.md",
+      "size_bytes": 69,
+      "sha256": "7a480d8b9c65d0a527a93adce329c03bd8173513d8f9718806823509c37650e0"
+    },
+    {
+      "path": "evals/fixtures/mutated/en-05.md",
+      "size_bytes": 103,
+      "sha256": "afb859623aa97042a6d5e64d61f9881df1a99145dfebe4fbb1ae87644cff2224"
+    },
+    {
+      "path": "evals/fixtures/mutated/en-06.md",
+      "size_bytes": 70,
+      "sha256": "024639efe582d71a0d93f9126f1fd93933a80ce21ca3bbe0d9c687d7d5f394fb"
+    },
+    {
+      "path": "evals/fixtures/mutated/zh-01.md",
+      "size_bytes": 35,
+      "sha256": "2442309cf9eaeec55f85882353fa21f956864868cbafc7a5b1edd6d42ec32162"
+    },
+    {
+      "path": "evals/fixtures/mutated/zh-02.md",
+      "size_bytes": 76,
+      "sha256": "30216e6d261e7c161c0a7dab512cda0d006c22bd071265df73c5a9f6f94ca292"
+    },
+    {
+      "path": "evals/fixtures/mutated/zh-03.md",
+      "size_bytes": 53,
+      "sha256": "272fb59e0a9cdf9a4a9c12374dda892fda3acde610127d5ef5a0d04fa9b078ee"
+    },
+    {
+      "path": "evals/fixtures/mutated/zh-04.md",
+      "size_bytes": 58,
+      "sha256": "5089913151d339636ad117d4bf9d8a676f1982c3b567bdb2dc382e2f17784439"
+    },
+    {
+      "path": "evals/fixtures/mutated/zh-05.md",
+      "size_bytes": 77,
+      "sha256": "5fde15665579801bba8d544f884e3777e3579ec01c9dd541b5d7d1c854f56deb"
+    },
+    {
+      "path": "evals/fixtures/mutated/zh-06.md",
+      "size_bytes": 94,
+      "sha256": "f3ed6ce7df1f835a50a261e5974a7fef8660078f4441ab62c2116cb1cc63bf30"
     },
     {
       "path": "examples/requests.md",
       "size_bytes": 2024,
       "sha256": "d30976097ee44620166f2e758aaa1f079988f7e3b1cac30eb303fea2fe29a859"
+    },
+    {
+      "path": "scripts/check_batch.py",
+      "size_bytes": 7849,
+      "sha256": "07be77bdd3a54f4b78a54627a65a113b3104c11aad2d278e0df60042e4a1f43e"
+    },
+    {
+      "path": "scripts/check_text.py",
+      "size_bytes": 1655,
+      "sha256": "032082af2c803e77577a3b5dd9144918cdea8fc545f778e53a3af48acbd08c28"
+    },
+    {
+      "path": "scripts/precision_checks.py",
+      "size_bytes": 27196,
+      "sha256": "cad6696a9453af7f5f1c82960d69f8b76916e95e5b25062da2047af27c182ef2"
     },
     {
       "path": "scripts/prepare_install.py",
@@ -189,6 +339,11 @@
       "path": "skills/ste-precision/tests/test-cases.md",
       "size_bytes": 11758,
       "sha256": "336ea65748006687ab908af87e35fb1eadda9caa5a0e8a3f9df80a35299af636"
+    },
+    {
+      "path": "tests/test_checks.py",
+      "size_bytes": 20478,
+      "sha256": "5536c01fda52f0de520fc8934192800df6ee9ef8f04de4cd6cd31c4638909a49"
     },
     {
       "path": "tests/test_export.py",

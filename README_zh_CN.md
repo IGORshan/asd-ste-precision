@@ -143,7 +143,7 @@ ASD-STE Precision 是独立项目。它没有实现整套标准或其受控词�
 
 ## 验证与使用边界
 
-Skill 规则版本：**0.5.1** · 仓库包版本：**0.5.1-export.2**。
+Skill 规则版本：**0.5.1** · 仓库包版本：**0.5.1-export.3**。
 
 仓库提供安装文件测试和历史输出记录。本包在 Codex CLI、Claude Code 中的实际发现与新模型执行仍未验证。历史结果不能证明它在所有模型、语言和领域中都可靠；如果遗漏条件会影响实际决策或操作，应复核输出。
 
@@ -154,13 +154,15 @@ python3 -B scripts/verify_package.py
 python3 -B -m unittest discover -s tests -v
 ```
 
-第一条命令检查文件清单与哈希，不评价写作质量。测试检查打包和安装，不运行模型。校验时，请将生成文件和本地 skill 安装放在源码包目录之外。
+第一条命令检查文件清单与哈希，不评价写作质量。测试覆盖打包、安装，以及使用预先编写样例的开发检查工具；不运行模型，也不证明改写质量。校验时，请将生成文件和本地 skill 安装放在源码包目录之外。
 
 [验证记录](docs/VALIDATION.md) · [平台适配说明](docs/PORTABILITY.md) · [行为验收用例](skills/ste-precision/tests/test-cases.md)
 
 ## 参与维护
 
 规则统一维护在 `skills/ste-precision/`，中英文 README 保持同步。有意修改文件后，按[维护指南](docs/MAINTENANCE.md)检查变更、重新生成清单，并验证干净的发布副本。改动写作行为时，还需要执行相关验收用例并记录实际输出。
+
+[开发检查工具](docs/CHECKING.md)可以检查已保存的中英文改写，并批量比较不同版本的输出。它们提供待复核的问题，不保证必要信息全部保留；日常调用 skill 时不会自动运行。
 
 [来源与署名](docs/PROVENANCE.md)
 

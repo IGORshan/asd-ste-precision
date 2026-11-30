@@ -148,7 +148,7 @@ ASD-STE Precision is an independent project. It does not implement the full stan
 
 ## Verification and limits
 
-Skill rules: **0.5.1** · Repository package: **0.5.1-export.2**.
+Skill rules: **0.5.1** · Repository package: **0.5.1-export.3**.
 
 Installation-file tests and historical example outputs are available. Actual discovery and fresh model execution in Codex CLI and Claude Code remain unverified for this package. Historical results do not establish reliability across models, languages or domains. Review outputs before relying on them where an omitted condition could matter.
 
@@ -159,13 +159,15 @@ python3 -B scripts/verify_package.py
 python3 -B -m unittest discover -s tests -v
 ```
 
-The first command checks file inventory and hashes, not writing quality. The tests check packaging and installation, not model behavior. Keep generated files and local installations outside the source package when verifying it.
+The first command checks file inventory and hashes, not writing quality. The tests cover packaging, installation, and the development checkers using editorial fixtures. They do not invoke a model or establish rewriting quality. Keep generated files and local installations outside the source package when verifying it.
 
 [Validation records](docs/VALIDATION.md) · [Platform details](docs/PORTABILITY.md) · [Behavioral acceptance cases](skills/ste-precision/tests/test-cases.md)
 
 ## Contributing and maintenance
 
 Maintain the rules in `skills/ste-precision/`; keep the two README versions aligned. After intentional edits, follow the [maintenance guide](docs/MAINTENANCE.md) to review changes, regenerate the file manifest, and check a clean release snapshot. Changes to rewriting behavior also need relevant acceptance cases and recorded outputs.
+
+[Development checks](docs/CHECKING.md) can inspect saved Chinese and English rewrites and compare batches of outputs. They identify issues for review; they do not certify that all necessary meaning survived. Normal skill use does not run these tools automatically.
 
 [Source and attribution](docs/PROVENANCE.md)
 

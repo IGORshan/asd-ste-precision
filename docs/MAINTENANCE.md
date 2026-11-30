@@ -54,7 +54,7 @@ The following steps are for changes to the distributed repository. They are not 
 | --- | --- | --- |
 | Verify package files | Detect an incomplete copy or bytes that differ from the release manifest. | Before installation or an update; the installing agent can run this. |
 | Regenerate the manifest | Record the intended file inventory and checksums after repository changes. | When preparing a changed release, not during an ordinary installation. |
-| Run installation tests | Check file copying, existing-installation protection, and manifest handling. | Before publishing repository changes. |
+| Run regression tests | Check installation, manifest handling, and the development checkers against their fixtures. | Before publishing repository changes. |
 | Verify a clean archive or clone | Check the files actually committed or published, including hidden files. | Before and after publishing a release. |
 
 1. Keep writing rules in `skills/ste-precision/`, usage instructions aligned in both READMEs, and both `LICENSE` copies identical. For rule changes, run the affected [behavioral cases](../skills/ste-precision/tests/test-cases.md) and review actual outputs.

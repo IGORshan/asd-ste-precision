@@ -1,0 +1,81 @@
+{
+  "zh-01": {
+    "mutated_required_rules": [
+      "obligation-change",
+      "limit-change"
+    ],
+    "mutated_error_rules": []
+  },
+  "zh-02": {
+    "mutated_required_rules": [
+      "negation-change"
+    ],
+    "mutated_error_rules": []
+  },
+  "zh-03": {
+    "mutated_required_rules": [
+      "number-change"
+    ],
+    "mutated_error_rules": []
+  },
+  "zh-04": {
+    "mutated_required_rules": [
+      "negation-change",
+      "uncertainty-change"
+    ],
+    "mutated_error_rules": []
+  },
+  "zh-05": {
+    "mutated_required_rules": [
+      "protected-literal"
+    ],
+    "mutated_error_rules": [
+      "protected-literal"
+    ]
+  },
+  "zh-06": {
+    "mutated_required_rules": [],
+    "mutated_error_rules": []
+  },
+  "en-01": {
+    "mutated_required_rules": [
+      "obligation-change",
+      "uncertainty-change",
+      "limit-change"
+    ],
+    "mutated_error_rules": []
+  },
+  "en-02": {
+    "mutated_required_rules": [
+      "negation-change"
+    ],
+    "mutated_error_rules": []
+  },
+  "en-03": {
+    "mutated_required_rules": [
+      "number-change"
+    ],
+    "mutated_error_rules": []
+  },
+  "en-04": {
+    "mutated_required_rules": [
+      "uncertainty-change"
+    ],
+    "mutated_error_rules": []
+  },
+  "en-05": {
+    "mutated_required_rules": [
+      "protected-literal"
+    ],
+    "mutated_error_rules": [
+      "protected-literal"
+    ]
+  },
+  "en-06": {
+    "mutated_required_rules": [
+      "spelling-variant",
+      "condition-change"
+    ],
+    "mutated_error_rules": []
+  }
+}

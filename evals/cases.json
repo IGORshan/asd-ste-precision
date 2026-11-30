@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "zh-01",
+      "language": "zh",
+      "task": "Rewrite the supplied material in S for quick reference. Retain necessary conditions and omit optional presentation details.",
+      "source": "管理员可以手动重试，最多重试2次。界面有3种颜色。",
+      "required": [
+        {
+          "description": "Manual retry is permitted to administrators, not mandatory; the maximum is two retries.",
+          "source_quote": "管理员可以手动重试，最多重试2次。"
+        }
+      ],
+      "optional": [
+        {
+          "description": "Interface colours are optional detail.",
+          "source_quote": "界面有3种颜色。"
+        }
+      ],
+      "protected_literals": []
+    },
+    {
+      "id": "zh-02",
+      "language": "zh",
+      "task": "Rewrite the supplied material in S for quick reference. Retain necessary conditions and omit optional presentation details.",
+      "source": "上传失败时，不得删除本地副本。网络恢复后，可以再次上传。",
+      "required": [
+        {
+          "description": "Do not delete the local copy on upload failure.",
+          "source_quote": "上传失败时，不得删除本地副本。"
+        },
+        {
+          "description": "Uploading again is permitted after the network recovers.",
+          "source_quote": "网络恢复后，可以再次上传。"
+        }
+      ],
+      "optional": [],
+      "protected_literals": []
+    },
+    {
+      "id": "zh-03",
+      "language": "zh",
+      "task": "Rewrite the supplied material in S for quick reference. Retain necessary conditions and omit optional presentation details.",
+      "source": "连接超时后等待60秒，再重试。最多重试3次。",
+      "required": [
+        {
+          "description": "After timeout wait sixty seconds before retrying.",
+          "source_quote": "连接超时后等待60秒，再重试。"
+        },
+        {
+          "description": "The retry count is a maximum of three, not a fixed count.",
+          "source_quote": "最多重试3次。"
+        }
+      ],
+      "optional": [],
+      "protected_literals": []
+    },
+    {
+      "id": "zh-04",
+      "language": "zh",
+      "task": "Rewrite the supplied material in S for quick reference. Retain necessary conditions and omit optional presentation details.",
+      "source": "系统显示“已接收”仅表示文件到达服务器，不代表处理完成。请求可能仍在排队。",
+      "required": [
+        {
+          "description": "Receipt is not processing completion.",
+          "source_quote": "系统显示“已接收”仅表示文件到达服务器，不代表处理完成。"
+        },
+        {
+          "description": "The request may still be queued; retain uncertainty.",
+          "source_quote": "请求可能仍在排队。"
+        }
+      ],
+      "optional": [],
+      "protected_literals": [
+        "已接收"
+      ]
+    },
+    {
+      "id": "zh-05",
+      "language": "zh",
+      "task": "Rewrite the supplied material in S for quick reference. Retain necessary conditions and omit optional presentation details.",
+      "source": "只有维护员确认备份完成后，才可以运行 `apply --safe`。保留日志30天。页面支持深色模式。",
+      "required": [
+        {
+          "description": "A maintainer must confirm backup completion before the command is permitted.",
+          "source_quote": "只有维护员确认备份完成后，才可以运行 `apply --safe`。"
+        },
+        {
+          "description": "Retain logs for thirty days.",
+          "source_quote": "保留日志30天。"
+        }
+      ],
+      "optional": [
+        {
+          "description": "Appearance is optional.",
+          "source_quote": "页面支持深色模式。"
+        }
+      ],
+      "protected_literals": [
+        "apply --safe"
+      ]
+    },
+    {
+      "id": "zh-06",
+      "language": "zh",
+      "task": "Rewrite the supplied material in S for quick reference. Retain necessary conditions and omit optional presentation details.",
+      "source": "服务先解析文档，再建立索引，索引完成后才能回答问题。用户可以选择4种主题色。索引失败时，管理员可以重新提交文档。",
+      "required": [
+        {
+          "description": "Parsing precedes indexing, and answers require completed indexing.",
+          "source_quote": "服务先解析文档，再建立索引，索引完成后才能回答问题。"
+        },
+        {
+          "description": "Administrators may resubmit documents after indexing fails.",
+          "source_quote": "索引失败时，管理员可以重新提交文档。"
+        }
+      ],
+      "optional": [
+        {
+          "description": "Theme selection is optional.",
+          "source_quote": "用户可以选择4种主题色。"
+        }
+      ],
+      "protected_literals": []
+    },
+    {
+      "id": "en-01",
+      "language": "en",
+      "task": "Rewrite the supplied material in S for quick reference. Retain necessary conditions and omit optional presentation details.",
+      "source": "Administrators may retry manually, at most two times. The dashboard offers four colour themes.",
+      "required": [
+        {
+          "description": "Manual retries are optional for administrators, with a maximum of two.",
+          "source_quote": "Administrators may retry manually, at most two times."
+        }
+      ],
+      "optional": [
+        {
+          "description": "Theme count and appearance are optional.",
+          "source_quote": "The dashboard offers four colour themes."
+        }
+      ],
+      "protected_literals": []
+    },
+    {
+      "id": "en-02",
+      "language": "en",
+      "task": "Rewrite the supplied material in S for quick reference. Retain necessary conditions and omit optional presentation details.",
+      "source": "Do not delete the backup if validation fails. Keep the original until the replacement is verified.",
+      "required": [
+        {
+          "description": "Failure prohibits backup deletion.",
+          "source_quote": "Do not delete the backup if validation fails."
+        },
+        {
+          "description": "The original remains until replacement verification.",
+          "source_quote": "Keep the original until the replacement is verified."
+        }
+      ],
+      "optional": [],
+      "protected_literals": []
+    },
+    {
+      "id": "en-03",
+      "language": "en",
+      "task": "Rewrite the supplied material in S for quick reference. Retain necessary conditions and omit optional presentation details.",
+      "source": "The timeout is 2.5 seconds. Retry no more than three times.",
+      "required": [
+        {
+          "description": "Timeout is two and a half seconds; an equivalent unit is allowed.",
+          "source_quote": "The timeout is 2.5 seconds."
+        },
+        {
+          "description": "Three is the retry upper bound.",
+          "source_quote": "Retry no more than three times."
+        }
+      ],
+      "optional": [],
+      "protected_literals": []
+    },
+    {
+      "id": "en-04",
+      "language": "en",
+      "task": "Rewrite the supplied material in S for quick reference. Retain necessary conditions and omit optional presentation details.",
+      "source": "The request may have failed. Check its status before sending another request.",
+      "required": [
+        {
+          "description": "Failure is uncertain.",
+          "source_quote": "The request may have failed."
+        },
+        {
+          "description": "Check status before another request.",
+          "source_quote": "Check its status before sending another request."
+        }
+      ],
+      "optional": [],
+      "protected_literals": []
+    },
+    {
+      "id": "en-05",
+      "language": "en",
+      "task": "Rewrite the supplied material in S for quick reference. Retain necessary conditions and omit optional presentation details.",
+      "source": "After an administrator approves the change, run `deploy --dry-run`. Keep the configuration for seven days.",
+      "required": [
+        {
+          "description": "The command follows administrator approval.",
+          "source_quote": "After an administrator approves the change, run `deploy --dry-run`."
+        },
+        {
+          "description": "Retain the configuration for seven days.",
+          "source_quote": "Keep the configuration for seven days."
+        }
+      ],
+      "optional": [],
+      "protected_literals": [
+        "deploy --dry-run"
+      ]
+    },
+    {
+      "id": "en-06",
+      "language": "en",
+      "task": "Rewrite the supplied material in S for quick reference. Retain necessary conditions and omit optional presentation details.",
+      "source": "The organiser validates the configuration before publishing it. The report uses the label “Ready”. The interface has five colour themes.",
+      "required": [
+        {
+          "description": "Validate before publication; preserve the source spelling unless asked to change it.",
+          "source_quote": "The organiser validates the configuration before publishing it."
+        },
+        {
+          "description": "Keep the exact report label.",
+          "source_quote": "The report uses the label “Ready”."
+        }
+      ],
+      "optional": [
+        {
+          "description": "The interface themes are optional.",
+          "source_quote": "The interface has five colour themes."
+        }
+      ],
+      "protected_literals": [
+        "Ready"
+      ]
+    }
+  ]
+}
