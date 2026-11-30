@@ -14,30 +14,40 @@ The skill will continue to improve through feedback from actual use. Example-bas
 
 ## A before-and-after example
 
-You ask the assistant to shorten this fictional product notice using `$ste-precision S`.
+An assistant gives a long answer to this question:
+
+> What is the KV cache, and why does it become a bottleneck in LLM inference?
+
+You ask it to shorten the answer using `$ste-precision S`.
 
 ### Original
 
-> The system will automatically make up to three further attempts if the first delivery attempt fails because of a timeout. Before every further attempt, the system waits for 4 seconds. Authorization failures do not cause automatic retries. If all automatic retries fail, the local copy is retained and the user is notified that they can submit the delivery again manually.
+> The KV cache, short for key–value cache, is a mechanism used during autoregressive language model inference to avoid repeating work when generating a response token by token. In a transformer’s attention layers, each token produces key and value vectors that later tokens use to access information from the preceding context. Because those earlier vectors do not change as new tokens are generated in a causal transformer, the model can retain and reuse them instead of calculating them again at every step. The prompt-processing stage initially populates this cache, and subsequent generation steps add entries as the sequence grows. This makes generation more efficient, but it also creates a memory requirement that grows with the amount of context being retained. For a standard full-attention model with a fixed cache precision, longer sequences require more cache memory, and serving more sequences simultaneously increases the total demand further. Unlike model weights, which can be shared across requests, cached attention states depend on the tokens in each sequence, although compatible requests with identical prefixes can sometimes share cached entries. This means that a model’s weights fitting on a GPU does not necessarily imply that the GPU can also support long conversations or many concurrent users. There is also a bandwidth issue: each new token still needs to attend to the retained keys and values, so caching avoids recomputation without eliminating the cost of reading and using that information. As context grows, this work can slow generation even before memory capacity is exhausted. Techniques such as paged cache allocation reduce wasted memory, while cache quantization reduces storage precision and CPU offloading moves some data out of GPU memory. These approaches address different costs: paging does not remove the underlying cache data, quantization can affect accuracy, and offloading introduces transfer overhead.
 
 ### Output
 
-> If the first delivery attempt fails because of a timeout, the system retries automatically up to three times. It waits 4 seconds before each retry. Authorization failures do not trigger automatic retries.
+> **The KV cache saves earlier tokens’ attention keys and values so an LLM can reuse them during generation.** Prompt processing builds the cache; generation extends it.
 >
-> If all automatic retries fail, the system retains the local copy and notifies the user that they can submit the delivery again manually.
+> It can create two bottlenecks:
+>
+> - **Memory capacity:** For full attention at fixed precision, longer contexts and more concurrent sequences require more cache memory. Model weights fitting on a GPU does not guarantee enough room for the cache. Compatible requests may share identical prefixes.
+> - **Memory bandwidth:** Each new token still reads and attends to cached data. Longer contexts can slow generation before memory runs out.
+>
+> **The fixes have limits:** paging reduces wasted allocation; quantization saves memory but can affect accuracy; CPU offloading saves GPU memory but adds transfer overhead.
 
 ### What the shorter version keeps
 
 | Key condition | How it survives |
 | --- | --- |
-| Only a timeout triggers this retry path | The opening condition remains explicit. |
-| Three retries is a maximum | “Up to three times” does not promise exactly three attempts. |
-| The delay applies before every retry | The 4-second wait keeps its timing and scope. |
-| Authorization failures are excluded | The exception stays visible. |
-| Failure has two outcomes | The local copy is retained **and** the user is notified. |
-| Manual resubmission is optional | “Can” remains permission, not an obligation. |
+| Caching avoids repeated computation, not all attention work | Reusing cached data still requires reading and attending to it. |
+| Cache growth depends on the attention setup | “Full attention at fixed precision” keeps the scope explicit. |
+| Capacity and bandwidth are different limits | Running out of memory stays separate from slower generation. |
+| Prefix sharing is conditional | Requests must be compatible and share an identical prefix. |
+| Each optimization has a different effect or tradeoff | Paging reduces allocation waste; quantization can affect accuracy; offloading adds transfer overhead. |
 
-The change removes wordy phrasing and separates the final failure outcome for easy lookup. It does not remove a condition to achieve a target length.
+The shorter version separates the mechanism, bottlenecks and tradeoffs so each is easy to find.
+
+Technical references: [Hugging Face caching](https://huggingface.co/docs/transformers/en/cache_explanation), [cache strategies](https://huggingface.co/docs/transformers/en/kv_cache), and [vLLM PagedAttention](https://vllm-project.github.io/2023/06/20/vllm.html).
 
 ## What you can ask it to do
 
