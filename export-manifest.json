@@ -62,18 +62,13 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 11949,
-      "sha256": "25db3c4a7c761714a824443413460f4f8983f97e2cda1c3ca0fe41843dc6a4e3"
+      "size_bytes": 12044,
+      "sha256": "838d397132a9bf02502af623211baff0325f2a8b0e4d0b468b95f21c484c3d33"
     },
     {
       "path": "README_zh_CN.md",
-      "size_bytes": 13352,
-      "sha256": "b1a3f5e537205876eb083948ab7723d78e0aadc81be54213c78aeeb94654268b"
-    },
-    {
-      "path": "docs/AB-PILOT-2026-11-30.md",
-      "size_bytes": 12962,
-      "sha256": "be1c83cf5369ef76fcc603013e944dad8600e4252b1c7efe039cabaf91dcc9e1"
+      "size_bytes": 12273,
+      "sha256": "2934c74a890365ae94ccba07a33d68004c71ba6728638d98e1e949e2bb11b49e"
     },
     {
       "path": "docs/EXPORT-REPORT.md",
@@ -92,13 +87,13 @@
     },
     {
       "path": "docs/PROVENANCE.md",
-      "size_bytes": 4273,
-      "sha256": "c7033f671d5942b02c342a0d998c9fdfcaea6161cfdc8b7e5688d3082978f2b3"
+      "size_bytes": 3807,
+      "sha256": "9f517e4d8885770a67ac4de9c32340c8a9b7496f1cdfc502d6af619d1ea18f28"
     },
     {
       "path": "docs/VALIDATION.md",
-      "size_bytes": 8653,
-      "sha256": "efffc2d46a327a3624d78638d24bd0f842305c63efee03d22149060829fab722"
+      "size_bytes": 7180,
+      "sha256": "5ab6b33f024a478f5ba3f188b24391cc5ed29e701e94da71d7f63cfadb14d874"
     },
     {
       "path": "docs/source-file-map.json",

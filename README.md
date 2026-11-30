@@ -35,7 +35,14 @@ You ask it to shorten the answer using `$ste-precision S`.
 >
 > **The fixes have limits:** paging reduces wasted allocation; quantization saves memory but can affect accuracy; CPU offloading saves GPU memory but adds transfer overhead.
 
-### What the shorter version keeps
+---
+
+<details>
+<summary>Example notes and references</summary>
+
+The shorter version makes the main points easier to find while retaining the conditions needed to avoid confusion.
+
+**What the shorter version keeps**
 
 | Key condition | How it survives |
 | --- | --- |
@@ -45,9 +52,9 @@ You ask it to shorten the answer using `$ste-precision S`.
 | Prefix sharing is conditional | Requests must be compatible and share an identical prefix. |
 | Each optimization has a different effect or tradeoff | Paging reduces allocation waste; quantization can affect accuracy; offloading adds transfer overhead. |
 
-The shorter version separates the mechanism, bottlenecks and tradeoffs so each is easy to find.
-
 Technical references: [Hugging Face caching](https://huggingface.co/docs/transformers/en/cache_explanation), [cache strategies](https://huggingface.co/docs/transformers/en/kv_cache), and [vLLM PagedAttention](https://vllm-project.github.io/2023/06/20/vllm.html).
+
+</details>
 
 ## What you can ask it to do
 
