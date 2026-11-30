@@ -84,7 +84,11 @@ AI 助手回答了下面这个问题，再用 `$ste-precision S` 将长段落整
 
 ## 开始使用
 
-准备一个支持本地 skill 的 AI 助手、一个已有项目目录，以及 Python 3.9 或更新版本。下载本仓库，或运行：
+首次安装可以交给 agent 完成，不必先阅读维护指南。Agent 需要能够访问目标环境中的文件并执行命令。告诉它你使用的助手和项目目录，例如：
+
+> 请从 https://github.com/IGORshan/asd-ste-precision 将 ASD-STE Precision 安装到 `/absolute/path/to/your-project`，供 Codex 使用。按仓库的安装说明完成文件检查和安装，并检查我能否调用这个 skill。
+
+如果手动安装，请准备一个支持本地 skill 的 AI 助手、一个已有项目目录，以及 Python 3.9 或更新版本。下载本仓库，或运行：
 
 ```sh
 git clone https://github.com/IGORshan/asd-ste-precision.git

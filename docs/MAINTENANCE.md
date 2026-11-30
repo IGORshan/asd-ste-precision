@@ -1,8 +1,17 @@
 # Installation and maintenance
 
+First-time users can start with the [README](../README.md#get-started) and ask an agent to handle installation. Reading this guide is not a prerequisite for using the skill. It provides the operational steps for an agent with file and command access, or for someone installing or maintaining the files manually.
+
 ## Install
 
-Use Python 3.9+ and an existing project directory. From the repository root, run:
+An installation agent should:
+
+1. Use the host and existing project directory specified by the user. Ask for either if it is missing. Check that Python 3.9+ and the necessary file and command access are available.
+2. Obtain the repository separately from the installed copy. From its root, run `python3 -B scripts/verify_package.py`. This detects missing or changed package files before they are copied. If it fails, identify the problem or obtain a complete copy; do not regenerate the manifest to make a download pass.
+3. Run the installer for the selected host. If an installation already exists, use the backup and update procedure below to preserve customizations.
+4. Check discovery and an explicit invocation in the host when accessible. Report the installed path, completed checks, and anything the user still needs to do. File copying alone does not establish that the host can invoke the skill.
+
+For Codex, run from the repository root:
 
 ```sh
 python3 -B scripts/prepare_install.py --platform codex --project "/absolute/path/to/your-project"
@@ -40,6 +49,13 @@ Move the installed `ste-precision` directory outside host discovery, as in the b
 The following steps are for changes to the distributed repository. They are not needed each time someone uses the skill. Use a Git checkout: an extracted archive can be verified, but manifest regeneration requires Git.
 
 `export-manifest.json` lists release files and a SHA-256 checksum for each file. After an intentional edit, the recorded checksums need updating so the verifier can distinguish the new release from missing or altered files. Installation tests separately check the helper scripts; neither process evaluates model answers.
+
+| Operation | Purpose | When it is needed |
+| --- | --- | --- |
+| Verify package files | Detect an incomplete copy or bytes that differ from the release manifest. | Before installation or an update; the installing agent can run this. |
+| Regenerate the manifest | Record the intended file inventory and checksums after repository changes. | When preparing a changed release, not during an ordinary installation. |
+| Run installation tests | Check file copying, existing-installation protection, and manifest handling. | Before publishing repository changes. |
+| Verify a clean archive or clone | Check the files actually committed or published, including hidden files. | Before and after publishing a release. |
 
 1. Keep writing rules in `skills/ste-precision/`, usage instructions aligned in both READMEs, and both `LICENSE` copies identical. For rule changes, run the affected [behavioral cases](../skills/ste-precision/tests/test-cases.md) and review actual outputs.
 2. Review changes and stage only intended paths with `git add <paths>`, including additions and removals. The updater selects files from Git's index but hashes their current working-tree contents.

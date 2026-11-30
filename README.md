@@ -10,7 +10,7 @@ The skill gives the model rules for selecting content and expressing it clearly.
 
 The skill will continue to improve through feedback from actual use. Example-based calibration and testing will help refine what it keeps, what it leaves out and how clearly and faithfully it expresses the source.
 
-[See an example](#a-before-and-after-example) · [Get started](#get-started) · [Where STE comes from](#where-asd-ste100-comes-from) · [License](#license)
+[See an example](#a-before-and-after-example) · [Get started](#get-started) · [Why use a skill?](#why-not-just-use-a-good-prompt) · [Where STE comes from](#where-asd-ste100-comes-from) · [License](#license)
 
 ## A before-and-after example
 
@@ -56,6 +56,19 @@ Technical references: [Hugging Face caching](https://huggingface.co/docs/transfo
 
 </details>
 
+## Why not just use a good prompt?
+
+A good prompt can produce similar results. ASD-STE Precision combines clarity principles from aircraft technical writing with rules for selecting content, preserving conditions, and reviewing the result. We use calibrated examples and targeted tests to check which cuts help understanding and which change the meaning. The value is in reducing the work of repeatedly designing instructions and giving improvements a clear basis. Whether it outperforms a simpler prompt needs to be tested through comparisons.
+
+It may help with:
+
+- **Less repetition.** You do not have to explain “keep it short, but preserve the limits” every time.
+- **Clearer content choices.** Define which details can be omitted and which conditions must stay.
+- **More consistent behavior.** Use consistent rules to reduce swings between excessive compression and repeating the entire source. This still needs testing across repeated runs.
+- **Reusable corrections.** Turn mistakes corrected during use into rules and examples for future tasks.
+
+These are design goals, not a guarantee that every output will outperform a plain prompt. Comparisons should use a clear, carefully written prompt.
+
 ## What you can ask it to do
 
 | Your task | Intended result |
@@ -75,7 +88,11 @@ The skill first identifies the task, selects the necessary facts and relationshi
 
 ## Get started
 
-Use a host that supports local skills, an existing project directory, and Python 3.9 or later for the installer. Download this repository or clone it:
+For a first installation, you can let an agent handle setup without reading the maintenance guide. The agent needs file access and permission to run commands in the target environment. Tell it which assistant and project to use, for example:
+
+> Install ASD-STE Precision from https://github.com/IGORshan/asd-ste-precision for Codex in `/absolute/path/to/your-project`. Follow the repository's installation instructions, run the package check, and check that I can invoke the skill.
+
+For manual setup, use a host that supports local skills, an existing project directory, and Python 3.9 or later for the installer. Download this repository or clone it:
 
 ```sh
 git clone https://github.com/IGORshan/asd-ste-precision.git

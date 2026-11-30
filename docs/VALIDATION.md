@@ -1,5 +1,7 @@
 # Validation
 
+This page explains what the checks cover. First-time users can delegate the package check and installation to an agent; they do not need to study these details before using the skill. See the [installation steps](MAINTENANCE.md#install).
+
 ## Package and installation checks
 
 Run these commands from the repository root with Python 3.9+:

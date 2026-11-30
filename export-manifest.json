@@ -62,13 +62,13 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 11985,
-      "sha256": "834bcfff47636522b7bd26e98d7af29cf455161beb87554e34dc74a7b4a7b837"
+      "size_bytes": 13747,
+      "sha256": "a222605b0481fddc3b9419dbc7beeb748563bae40a8ffefed0a4eb6dcd7da8a9"
     },
     {
       "path": "README_zh_CN.md",
-      "size_bytes": 12226,
-      "sha256": "5e1635514a7774dd68853ecfe18e91d62363ed00af50dd00af5d5eb5360e07e4"
+      "size_bytes": 12678,
+      "sha256": "7b7603c7c5f5d2b9969410801a1b92b062e00b7609662fde45d49e0b30280313"
     },
     {
       "path": "docs/COMPARISONS.md",
@@ -77,8 +77,8 @@
     },
     {
       "path": "docs/MAINTENANCE.md",
-      "size_bytes": 3883,
-      "sha256": "9441569b643dda8ae13488c1bf73ce5fb6091f28674a228216509bf3e09fd3f5"
+      "size_bytes": 5774,
+      "sha256": "9d0d84a6de5912b25ef1703de02c345eb849e34fa7cecb255719fda75094b111"
     },
     {
       "path": "docs/PORTABILITY.md",
@@ -92,8 +92,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "size_bytes": 2321,
-      "sha256": "3c49434ae0d670e0825df0e3cc8ed2f99d9ca7fa635a35755959bfd616fcb50c"
+      "size_bytes": 2560,
+      "sha256": "f865b23519e23946a84b194a8c24530a5e0318bb343d71c7fa74de042ef11fca"
     },
     {
       "path": "examples/requests.md",
