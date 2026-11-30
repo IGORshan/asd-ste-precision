@@ -1,8 +1,12 @@
 # Package validation
 
+## Chinese continuous-batching example — 2026-11-30
+
+The Chinese README main example now uses the owner-approved continuous-batching explanation and S rewrite from the development conversation. The question, source and output preserve the approved text, with Markdown quote formatting for the source. This is an in-context demonstration, not another A/B trial, an independent benchmark or an installed-host test. The README links the Orca paper and Hugging Face scheduling documentation consulted for the explanation. The two prior A/B trials and their raw outputs remain unchanged.
+
 ## Chinese README and A/B pilot record — 2026-11-30
 
-The Chinese README adds the rationale for using the skill and a summary of two fresh-context comparisons against a plain rewrite prompt. [The pilot record](AB-PILOT-2026-11-30.md) preserves the actual prompt, sources, first outputs, randomized labels, reader feedback, rule hashes and limitations. These are single-sample development comparisons, not an independent benchmark or host-discovery test. Canonical skill rules remain unchanged. The Chinese main example uses the second pilot source and skill output, with one disclosed editorial clarification of the summary-update condition. The raw pilot outputs remain unchanged.
+The Chinese README adds the rationale for using the skill and a summary of two fresh-context comparisons against a plain rewrite prompt. [The pilot record](AB-PILOT-2026-11-30.md) preserves the actual prompt, sources, first outputs, randomized labels, reader feedback, rule hashes and limitations. These are single-sample development comparisons, not an independent benchmark or host-discovery test. Canonical skill rules remain unchanged. At that revision, the Chinese main example used the second pilot source and skill output, with one disclosed editorial clarification of the summary-update condition. The raw pilot outputs remain unchanged.
 
 ## English README example update — 2026-11-30
 
