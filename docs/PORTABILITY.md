@@ -1,44 +1,28 @@
-# Portability
+# Platform compatibility
 
-Review date: 2026-11-29. Target documentation establishes installation conventions; it does not establish that this export was run in those applications.
+ASD-STE Precision needs an assistant that can read and follow the bundled Markdown instructions. A normal rewrite uses the material you supply; it does not require a browser, API key, or separate service.
 
-## Capabilities
+## Where and how to use it
 
-| Capability | Requirement | Export handling |
+| Host | Setup | Invocation |
 | --- | --- | --- |
-| Rewrite, summarize, translate, source-based answer | An instruction-following language model with the supplied material and rules | Preserve the original rules and source-boundary checks |
-| Load rules and examples | Read local/attached UTF-8 Markdown, or include those files in context | Preserve a self-contained relative directory tree |
-| Explicit invocation | Host-specific discovery and invocation controls | Codex metadata disables implicit invocation; Claude installer adds its equivalent metadata; other hosts require explicit requests |
-| Optional fact verification | Authorized browsing/retrieval tools when the task needs external facts | Keep host-specific permission rules; no browser dependency for a normal supplied-text rewrite; do not claim verification if unavailable |
-| Install helper | Python 3.9+, filesystem write access to the chosen project | Standard library only; no network calls, credentials or package installation |
-| OpenAI display metadata | Host supports agents/openai.yaml | Optional metadata, not a universal requirement |
-| UI icon | Host supports the supplied static SVG | Preserve source artwork; no remote images, scripts or event handlers |
+| Codex | Install into the project's `.agents/skills/ste-precision/` directory. | Explicitly invoke `$ste-precision S` or `$ste-precision L`. |
+| Claude Code | Install into the project's `.claude/skills/ste-precision/` directory. | Explicitly invoke `/ste-precision S` or `/ste-precision L`. |
+| Other file-capable assistants | Provide the complete `skills/ste-precision/` directory. | Ask the assistant to apply `SKILL.md` and its referenced rules. |
+| Plain chat or a model API | Supply the instructions and applicable reference files in context. | Explicitly request the skill; automatic file loading depends on the host. |
 
-No proprietary tool namespace, private file ID, runtime download, service token or ChatGPT account binding is required by the core rewriting workflow. Historical evidence references earlier host environments; those paths and private storage IDs have been anonymized. External articles and standards links are attribution/context, not executable runtime dependencies.
+See the [README](../README.md#get-started) for installation commands. The installer uses Python 3.9+ and the standard library. It prepares local project files and does not synchronize them to an account or cloud session.
 
-## Target evidence
+Loading only `SKILL.md` is insufficient: the assistant also needs the shared rules and selected S/L profile. Codex metadata disables implicit invocation; the Claude installer adds the equivalent setting.
 
-| Target | Status | Evidence | Unverified |
-| --- | --- | --- | --- |
-| Agent Skills directory format | Structurally reviewed | Safe YAML parsing, name/directory agreement, complete local references, file inventory | No official certification claimed |
-| Codex local skills | Structurally reviewed | Current docs reviewed; installer copy and explicit-only metadata checked in a clean temporary project | Codex discovery and actual model execution; CLI unavailable in this environment |
-| Claude Code local skills | Structurally reviewed | Current docs reviewed; generated frontmatter parsed; body/resource equality and project copy tested | Claude discovery, actual model execution and host enforcement; CLI unavailable |
-| Generic file-capable agent | Structurally reviewed | One relative entry and complete rules are provided | Automatic integration and model-specific adherence |
-| Plain chat/model API | Manual application only | Rules can be supplied as context | Automatic resource loading, context limits, tools and platform-specific semantics |
+## What has been checked
 
-No target row is labelled runtime-tested by this export. The package-level `ready` status concerns reviewed source completeness and delivery; it does not change these target rows.
+Automated tests check file copying, required resources, installation metadata, and protection of existing installations. Actual discovery, invocation, and model behavior in Codex and Claude Code remain unverified for this package. Other hosts also need their own checks; accepting Markdown does not guarantee adherence to the rules.
 
-## Adaptations
+See [Validation](VALIDATION.md) for the checks and their scope.
 
-1. Promote the original `source/` tree to the canonical `skills/ste-precision/` directory, eliminating a redundant account-plugin forwarding entry.
-2. Add `/ste-precision` and an explicit request to apply the bundled instructions as recognized invocation forms. Keep S/L resolution, source scope, writing rules and explicit-only intent unchanged.
-3. Remove legacy `policy.products` values from optional OpenAI metadata. Retain `allow_implicit_invocation: false`, title, description, default prompt and icon. Host-specific product identifiers are not portable compatibility declarations.
-4. Generate Claude's `disable-model-invocation: true` only at installation. No behavior forks or extra tools are introduced.
+## Host documentation
 
-## Official documentation reviewed
-
-- [Agent Skills specification](https://agentskills.io/specification): directory/frontmatter structure.
-- [OpenAI local skills](https://learn.chatgpt.com/docs/build-skills): project `.agents/skills/` and optional explicit-only OpenAI metadata. The older developer URL redirected here during review.
-- [Claude Code skills](https://code.claude.com/docs/en/skills): project `.claude/skills/`, `/name` invocation, and explicit-only metadata.
-
-Recheck these documents if target discovery rules change. The project installer targets local execution; it makes no account-sync or cloud-session installation claim.
+- [Agent Skills specification](https://agentskills.io/specification)
+- [OpenAI local skills](https://learn.chatgpt.com/docs/build-skills)
+- [Claude Code skills](https://code.claude.com/docs/en/skills)

@@ -150,7 +150,7 @@ The first command checks file inventory and hashes, not writing quality. The tes
 
 Maintain the rules in `skills/ste-precision/`; keep the two README versions aligned. After intentional edits, follow the [maintenance guide](docs/MAINTENANCE.md) to review changes, regenerate the file manifest, and check a clean release snapshot. Changes to rewriting behavior also need relevant acceptance cases and recorded outputs.
 
-[Source history and attribution](docs/PROVENANCE.md) · [Original export report](docs/EXPORT-REPORT.md)
+[Source and attribution](docs/PROVENANCE.md)
 
 ## License
 

@@ -57,48 +57,43 @@
     },
     {
       "path": "LICENSE_STATUS.md",
-      "size_bytes": 1093,
-      "sha256": "7bcb40c1eac0226b396a8448db630a17a0ffa5c278be7a2ee1ecfbf6a9030e7a"
+      "size_bytes": 898,
+      "sha256": "545e94c71c01ea92267d9b0e21d94069c36f2cd7481d346a503f5a5ecd8f6cee"
     },
     {
       "path": "README.md",
-      "size_bytes": 12044,
-      "sha256": "838d397132a9bf02502af623211baff0325f2a8b0e4d0b468b95f21c484c3d33"
+      "size_bytes": 11985,
+      "sha256": "834bcfff47636522b7bd26e98d7af29cf455161beb87554e34dc74a7b4a7b837"
     },
     {
       "path": "README_zh_CN.md",
-      "size_bytes": 12273,
-      "sha256": "2934c74a890365ae94ccba07a33d68004c71ba6728638d98e1e949e2bb11b49e"
+      "size_bytes": 12226,
+      "sha256": "5e1635514a7774dd68853ecfe18e91d62363ed00af50dd00af5d5eb5360e07e4"
     },
     {
-      "path": "docs/EXPORT-REPORT.md",
-      "size_bytes": 4403,
-      "sha256": "2c837763c618169cf016305474c25bb7fbe047ade9441215bd31bf72459561bf"
+      "path": "docs/COMPARISONS.md",
+      "size_bytes": 3578,
+      "sha256": "ae66bd080a7f6e4f7187cac8b5286a5a15744ae72acd2544282414a3d5c1631f"
     },
     {
       "path": "docs/MAINTENANCE.md",
-      "size_bytes": 4371,
-      "sha256": "5a48e861e322e59f8397e2a49af5b9b09a6f21db5c5ad179b0a9a75c741771a7"
+      "size_bytes": 3883,
+      "sha256": "9441569b643dda8ae13488c1bf73ce5fb6091f28674a228216509bf3e09fd3f5"
     },
     {
       "path": "docs/PORTABILITY.md",
-      "size_bytes": 4433,
-      "sha256": "a8bdc807553c539b25d7f6c0c6f783e8557f0a1a6373441516a0d611b3773c82"
+      "size_bytes": 2014,
+      "sha256": "04825a83ce61af19680030a5de60ccf7224b305cf6070f6500b3282e05fa1ec9"
     },
     {
       "path": "docs/PROVENANCE.md",
-      "size_bytes": 3807,
-      "sha256": "9f517e4d8885770a67ac4de9c32340c8a9b7496f1cdfc502d6af619d1ea18f28"
+      "size_bytes": 1308,
+      "sha256": "42dc3331a7aca92b2d29f6ae0068ad27d8aa26acc8a3ab31ed3aad028c7830e6"
     },
     {
       "path": "docs/VALIDATION.md",
-      "size_bytes": 7180,
-      "sha256": "5ab6b33f024a478f5ba3f188b24391cc5ed29e701e94da71d7f63cfadb14d874"
-    },
-    {
-      "path": "docs/source-file-map.json",
-      "size_bytes": 4662,
-      "sha256": "e9e9403d844966f39afef030532c5e49926d4caf09100b0855c3004a9fa31830"
+      "size_bytes": 2321,
+      "sha256": "3c49434ae0d670e0825df0e3cc8ed2f99d9ca7fa635a35755959bfd616fcb50c"
     },
     {
       "path": "examples/requests.md",

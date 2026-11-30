@@ -1,29 +1,48 @@
-# Installation updates and repository maintenance
+# Installation and maintenance
+
+## Install
+
+Use Python 3.9+ and an existing project directory. From the repository root, run:
+
+```sh
+python3 -B scripts/prepare_install.py --platform codex --project "/absolute/path/to/your-project"
+```
+
+For Claude Code, use `--platform claude`. The installer refuses to overwrite an existing skill.
+
+| Host | Installed directory |
+| --- | --- |
+| Codex | `<project>/.agents/skills/ste-precision/` |
+| Claude Code | `<project>/.claude/skills/ste-precision/` |
+
+Open the project in the host and confirm discovery and one explicit invocation. See the [README](../README.md#get-started) for examples.
 
 ## Update an installed copy
 
-The installer intentionally refuses to overwrite an existing skill. To update:
+1. Obtain the new repository version in a separate directory and run the [package checks](VALIDATION.md#package-and-installation-checks).
+2. Compare its `skills/ste-precision/` directory with the installed copy. Preserve any custom edits you need. Claude's installed `SKILL.md` has an added `disable-model-invocation: true` setting; that difference is expected.
+3. Move the installed directory to an unused backup location outside **all host skill-discovery directories**. For example, for Codex:
 
-1. Obtain the new repository version in a separate directory and run its verification commands before installing.
-2. Compare its `skills/ste-precision/` with your installed directory. For Claude, the installer adds `disable-model-invocation: true` to `SKILL.md`; that difference is expected. Keep any custom edits you still need.
-3. Move the existing installed directory to an unused backup location **outside all host skill-discovery directories**. For Codex the installed directory is `<project>/.agents/skills/ste-precision/`; for Claude it is `<project>/.claude/skills/ste-precision/`. Moving it removes the old active copy while preserving rollback.
-4. From the new repository root, rerun the appropriate `prepare_install.py` command from the README. Restore selected customizations deliberately, then test discovery and one representative request in the host.
-5. If the update fails, move the new copy out of the discovery directory and restore your backup to its original location. Keep the backup until you accept the new behavior.
+   ```sh
+   mv "/absolute/path/to/your-project/.agents/skills/ste-precision" "/absolute/path/to/backups/ste-precision-before-update"
+   ```
 
-To uninstall, move the installed `ste-precision` directory outside host discovery. Other skills in the project need no changes. Reload the host if its skill list is cached.
+   Replace both paths. The backup's parent directory must exist and the destination must be unused. For Claude, the source is `.claude/skills/ste-precision`.
+4. Run the installation command from the new repository. Restore selected customizations, then check discovery and a representative request in the host.
+5. To roll back, move the new installation out of the discovery directory and move the backup back to its original path. Keep the backup until you accept the update.
 
-## Change the repository
+## Uninstall
 
-Keep rewriting rules in the canonical `skills/ste-precision/` tree. Update both README languages when usage changes. Keep the root and bundled `LICENSE` copies identical. Do not rewrite historical outputs to look like results of a newer version.
+Move the installed `ste-precision` directory outside host discovery, as in the backup step above. Reload the host if its skill list is cached. You can delete the backup when you no longer need it; other skills require no changes.
 
-For a rule change, run affected [behavioral cases](../skills/ste-precision/tests/test-cases.md), record actual inputs and outputs, and separate model review from human acceptance. Packaging tests do not run those cases.
+## Maintainer checks
 
-## Regenerate the release manifest
+The following steps are for changes to the distributed repository. They are not needed each time someone uses the skill. Use a Git checkout: an extracted archive can be verified, but manifest regeneration requires Git.
 
-Use a Git checkout with Python 3.9+ and Git. An extracted archive can be verified without Git, but manifest regeneration uses Git's index to select release files. The updater hashes **current working-tree bytes** for those selected files; it preserves the manifest's other metadata.
+`export-manifest.json` lists release files and a SHA-256 checksum for each file. After an intentional edit, the recorded checksums need updating so the verifier can distinguish the new release from missing or altered files. Installation tests separately check the helper scripts; neither process evaluates model answers.
 
-1. Review `git status --short` and `git diff`. Update package version/date metadata and README versions when preparing a new package. Preserve historical report versions.
-2. Stage each intended addition, modification and removal with `git add <paths>` or `git add -u`. New files must be staged before regeneration; unrelated untracked files are never included automatically. Review the staged paths.
+1. Keep writing rules in `skills/ste-precision/`, usage instructions aligned in both READMEs, and both `LICENSE` copies identical. For rule changes, run the affected [behavioral cases](../skills/ste-precision/tests/test-cases.md) and review actual outputs.
+2. Review changes and stage only intended paths with `git add <paths>`, including additions and removals. The updater selects files from Git's index but hashes their current working-tree contents.
 3. Run:
 
    ```sh
@@ -31,19 +50,13 @@ Use a Git checkout with Python 3.9+ and Git. An extracted archive can be verifie
    python3 -B scripts/verify_package.py
    python3 -B -m unittest discover -s tests -v
    git diff --check
-   git diff -- export-manifest.json
    git add export-manifest.json
+   git diff --cached
    ```
 
-4. Review the final staged diff before committing. If you edit files again, repeat regeneration and validation. Confirm the committed snapshot with the procedure below.
+4. Commit after reviewing the staged changes. If you edit files again, stage those edits, regenerate the manifest, and repeat the checks. Do not regenerate it merely to silence a failed check on a download.
 
-Regeneration is for intentional, reviewed changes. Do not use it to hide a missing or damaged download. It refuses a missing tracked file and does not silently remove it from the manifest. To intentionally remove a release file, stage its deletion first.
-
-The verifier checks the **exact release inventory**, excluding only the root manifest itself and Git history. `.gitignore` prevents accidental Git additions; it does not exempt files from the verifier. Local caches, notes, or an installation inside the source tree can therefore cause a failure. Keep them outside the release tree, or check a clean committed snapshot. Use `-B` to avoid Python bytecode caches.
-
-## Verify the committed snapshot
-
-From the repository root, after committing:
+After committing, verify a clean snapshot, including hidden files:
 
 ```sh
 release_check_dir=$(mktemp -d)
@@ -52,6 +65,4 @@ python3 -B "$release_check_dir/scripts/verify_package.py"
 python3 -B -m unittest discover -s "$release_check_dir/tests" -v
 ```
 
-This checks only committed files and includes dotfiles such as `.gitignore`. The temporary directory remains available for inspection and can be removed afterward. Neither command invokes an AI model or proves host compatibility.
-
-Publish from Git or a verified Git archive so hidden files are retained. Verify a fresh clone after upload; checking only the pre-upload folder cannot detect an omitted upload.
+The temporary directory remains available for inspection. Publish the committed files and verify a fresh clone after upload.

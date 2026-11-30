@@ -158,7 +158,7 @@ python3 -B -m unittest discover -s tests -v
 
 规则统一维护在 `skills/ste-precision/`，中英文 README 保持同步。有意修改文件后，按[维护指南](docs/MAINTENANCE.md)检查变更、重新生成清单，并验证干净的发布副本。改动写作行为时，还需要执行相关验收用例并记录实际输出。
 
-[来源与署名](docs/PROVENANCE.md) · [初次导出报告](docs/EXPORT-REPORT.md)
+[来源与署名](docs/PROVENANCE.md)
 
 ## 许可证
 
